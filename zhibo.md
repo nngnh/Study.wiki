@@ -1,3 +1,4 @@
+# 总结
 1. HTML+DIV+CSS(DW)+PS的相关基础。
 2. 熟悉 前台+后台 的操作，摸索修改网站模板。
 3. 学会用ASP.NET(C#)  and SQL SERVER 2008搭建。
